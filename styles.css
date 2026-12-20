@@ -1,0 +1,46 @@
+:root {
+  --bg-color: #fff;
+  --font-color: #fff;
+  --main-color: #b55ffa;
+  --main-muted-color: #b55ffa2a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #191919;
+  }
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: inherit;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: var(--font-color);
+  background: var(--bg-color);
+}
+
+.greetings-widget {
+  padding: 32px;
+  border: 4px solid var(--main-color);
+  background-color: var(--main-muted-color);
+  border-radius: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.date-and-time {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
