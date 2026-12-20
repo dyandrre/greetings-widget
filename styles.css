@@ -54,3 +54,17 @@ span {
   font-size: 20px;
   font-weight: 300;
 }
+
+@media (max-width: 425px) {
+  .greetings-widget {
+    gap: 16px;
+    padding: 24px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+
+  span {
+    font-size: 14px;
+  }
+}
